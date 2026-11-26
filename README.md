@@ -1,4 +1,8 @@
-# 🌿 Motiva Field
+# Motiva Field — Mobile Prototype (Sprint 3)
+
+> Earlier academic iteration using React Native / Expo and simulated data.
+>
+> For the final delivery, see [Motiva Field — final repository](https://github.com/GuilhermeCalifoni-code/motiva-field).
 
 App mobile para monitoramento e gestão de vegetação em rodovias — CCR Motiva.
 
